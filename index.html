@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kidus – Web Developer</title>
+<meta name="claude:search" content="A one-page personal portfolio for a web developer. Sections for about, skills, featured projects and contact, with a featured demo mobile-money wallet project called etr. Clean, mobile-friendly layout in teal tones with light and dark modes.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f6f8fb;--card:#fff;--text:#14202e;--muted:#5f6c7b;--line:#e2e7ee;--a1:#0f766e;--a2:#2dd4bf;--on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d131b;--card:#17202b;--text:#eef2f7;--muted:#9aa6b6;--line:#263243;--a1:#14b8a6;--a2:#5eead4;--on:#04211d}}
+:root[data-theme="dark"]{--bg:#0d131b;--card:#17202b;--text:#eef2f7;--muted:#9aa6b6;--line:#263243;--a1:#14b8a6;--a2:#5eead4;--on:#04211d}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.logo{font-weight:800;font-size:20px;color:var(--a1);text-decoration:none}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:15px}nav a:hover{color:var(--a1)}
+.hero{padding:64px 0 48px}
+.hero small{color:var(--a1);font-weight:600;letter-spacing:.04em}
+h1{font-size:clamp(34px,7vw,54px);line-height:1.1;margin:8px 0 14px}
+.hero p{color:var(--muted);max-width:560px;font-size:19px;margin:0 0 24px}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;background:linear-gradient(135deg,var(--a1),var(--a2));color:var(--on);font-weight:700;text-decoration:none;margin:0 10px 10px 0}
+.btn.alt{background:none;border:1px solid var(--line);color:var(--text)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin:0 0 16px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.skills li{background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:20px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin:0 0 6px;font-size:19px}.card p{color:var(--muted);margin:0 0 12px;font-size:15px}
+.tag{display:inline-block;font-size:12px;color:var(--a1);border:1px solid var(--a1);border-radius:10px;padding:1px 8px;margin:0 6px 6px 0}
+.card a{color:var(--a1);font-weight:600;text-decoration:none}
+footer{padding:30px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">K.</a><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<small>WEB DEVELOPER</small>
+<h1>Hi, I’m Kidus.<br>I build websites and web apps.</h1>
+<p>I design and program fast, mobile-friendly websites, from simple landing pages to apps with accounts, databases and SMS notifications.</p>
+<a class="btn" href="#projects">See my work</a><a class="btn alt" href="#contact">Get in touch</a>
+</div>
+
+<section id="about">
+<h2>About me</h2>
+<p>I’m a web developer who enjoys turning ideas into working products. I like clean interfaces, simple code, and projects that solve a real problem.</p>
+<ul class="skills"><li>HTML &amp; CSS</li><li>JavaScript</li><li>Node.js &amp; Express</li><li>SQL / SQLite</li><li>REST APIs</li><li>SMS integration</li><li>Responsive design</li><li>Progressive web apps</li></ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card">
+<h3>etr – Demo Wallet App</h3>
+<p>A mobile-money style wallet demo: accounts with a PIN, sending fake ETB between users, transaction history, and an SMS sent to the receiver after each transfer. Built as a practice project with no real money.</p>
+<span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">SMS API</span><span class="tag">PWA</span><br>
+<a href="https://claude.ai/artifact/Pcw7hD1aS7xW7zoL9iuy9U">Open live demo →</a>
+</div>
+<div class="card">
+<h3>Project two</h3>
+<p>Describe another project here: what it does, who it’s for, and what you built. Add a link to the live site or the code.</p>
+<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+</div>
+<div class="card">
+<h3>Project three</h3>
+<p>Add one more project, or delete this card. Two or three strong projects are better than many weak ones.</p>
+<span class="tag">Your stack</span>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Want a website or have a project in mind? Send me a message.</p>
+<a class="btn" href="mailto:you@example.com">you@example.com</a>
+<a class="btn alt" href="https://github.com/">GitHub</a>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Kidus. Built with HTML, CSS and a little JavaScript.</div></footer>
+</body>
+</html>
